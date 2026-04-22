@@ -1,0 +1,578 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bright Future Academy - Online Coaching Platform for Class 9-12 Students">
+    <meta name="keywords" content="online coaching, CBSE, science, mathematics, PCM, PCB, class 10, class 12">
+    <title>Bright Future Academy - Learn Smarter, Score Higher</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="logo">
+                <i class="fas fa-graduation-cap"></i>
+                <span> A.S.pirants Academy</span>
+            </div>
+            
+            <div class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#courses" class="nav-link">Courses</a>
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#testimonials" class="nav-link">Testimonials</a>
+                <a href="#pricing" class="nav-link">Pricing</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Learn Smarter, Score Higher</h1>
+            <p class="hero-subtitle">Master Class 9-12 Science & Mathematics with Expert Teachers Through Interactive Online Classes</p>
+            
+            <div class="hero-buttons">
+                <button class="btn btn-primary" onclick="document.getElementById('pricing').scrollIntoView({behavior: 'smooth'})">Join Now</button>
+                <button class="btn btn-secondary" onclick="document.getElementById('demoForm').scrollIntoView({behavior: 'smooth'})">Free Demo Class</button>
+            </div>
+
+            <div class="hero-stats">
+                <div class="stat">
+                    <h3>10+</h3>
+                    <p>Years Experience</p>
+                </div>
+                <div class="stat">
+                    <h3>5000+</h3>
+                    <p>Students Trained</p>
+                </div>
+                <div class="stat">
+                    <h3>98%</h3>
+                    <p>Success Rate</p>
+                </div>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="floating-card card-1">
+                <i class="fas fa-book"></i>
+            </div>
+            <div class="floating-card card-2">
+                <i class="fas fa-laptop"></i>
+            </div>
+            <div class="floating-card card-3">
+                <i class="fas fa-trophy"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>About Bright Future Academy</h2>
+                <p>Your Partner in Academic Excellence</p>
+            </div>
+
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Transforming Education Through Technology</h3>
+                    <p>At Bright Future Academy, we believe that quality education should be accessible to every student. With over 10 years of experience in online coaching, we have successfully trained 5000+ students across India, helping them achieve their academic goals.</p>
+                    
+                    <p>Our expert faculty members combine traditional teaching methods with modern technology to create an engaging and interactive learning environment. We focus not just on scoring high marks, but on building a strong foundation and fostering a love for learning.</p>
+
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <p>CBSE Board Certified Curriculum</p>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <p>Experienced Faculty with 10+ Years</p>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <p>Personalized Learning Experience</p>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <p>24/7 Doubt Clearing Support</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-image">
+                    <div class="image-box">
+                        <div class="image-placeholder">
+                            <i class="fas fa-users"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses" class="courses">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Courses</h2>
+                <p>Comprehensive Programs Designed for Your Success</p>
+            </div>
+
+            <div class="courses-grid">
+                <div class="course-card">
+                    <div class="course-icon">
+                        <i class="fas fa-flask"></i>
+                    </div>
+                    <h3>Class 9-10 Science</h3>
+                    <p>Chemistry, Physics & Biology</p>
+                    <ul class="course-topics">
+                        <li><i class="fas fa-check"></i> Comprehensive Theory</li>
+                        <li><i class="fas fa-check"></i> Numerical Practice</li>
+                        <li><i class="fas fa-check"></i> Experiment Videos</li>
+                        <li><i class="fas fa-check"></i> Board Exam Prep</li>
+                    </ul>
+                    <button class="btn btn-outline" onclick="alert('Course Details Coming Soon!')">Learn More</button>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-icon">
+                        <i class="fas fa-calculator"></i>
+                    </div>
+                    <h3>Class 9-10 Mathematics</h3>
+                    <p>Algebra, Geometry & Statistics</p>
+                    <ul class="course-topics">
+                        <li><i class="fas fa-check"></i> Problem-Solving Approach</li>
+                        <li><i class="fas fa-check"></i> Shortcut Techniques</li>
+                        <li><i class="fas fa-check"></i> Regular Test Series</li>
+                        <li><i class="fas fa-check"></i> Mock Exams</li>
+                    </ul>
+                    <button class="btn btn-outline" onclick="alert('Course Details Coming Soon!')">Learn More</button>
+                </div>
+
+                <div class="course-card featured">
+                    <span class="badge">Popular</span>
+                    <div class="course-icon">
+                        <i class="fas fa-microscope"></i>
+                    </div>
+                    <h3>Class 11-12 PCM</h3>
+                    <p>Physics, Chemistry & Mathematics</p>
+                    <ul class="course-topics">
+                        <li><i class="fas fa-check"></i> Advanced Concepts</li>
+                        <li><i class="fas fa-check"></i> JEE Preparation</li>
+                        <li><i class="fas fa-check"></i> Competitive Exams Ready</li>
+                        <li><i class="fas fa-check"></i> Doubt Sessions Daily</li>
+                    </ul>
+                    <button class="btn btn-primary" onclick="document.getElementById('pricing').scrollIntoView({behavior: 'smooth'})">Enroll Now</button>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-icon">
+                        <i class="fas fa-dna"></i>
+                    </div>
+                    <h3>Class 11-12 PCB</h3>
+                    <p>Physics, Chemistry & Biology</p>
+                    <ul class="course-topics">
+                        <li><i class="fas fa-check"></i> Medical Entrance Ready</li>
+                        <li><i class="fas fa-check"></i> NEET Preparation</li>
+                        <li><i class="fas fa-check"></i> Practical Sessions</li>
+                        <li><i class="fas fa-check"></i> One-on-One Guidance</li>
+                    </ul>
+                    <button class="btn btn-outline" onclick="alert('Course Details Coming Soon!')">Learn More</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Choose Us</h2>
+                <p>Excellence in Every Aspect of Learning</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3>Live Interactive Classes</h3>
+                    <p>Real-time classes with interactive whiteboard, screen sharing, and instant doubt resolution from expert teachers</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-play-circle"></i>
+                    </div>
+                    <h3>Recorded Lectures</h3>
+                    <p>Access lifetime recorded sessions to revise at your own pace whenever you need them</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3>24/7 Doubt Solving</h3>
+                    <p>Dedicated support team available round the clock to clear all your academic doubts</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-clipboard-list"></i>
+                    </div>
+                    <h3>Comprehensive Test Series</h3>
+                    <p>Regular tests, mock exams, and practice papers to assess and improve your performance</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-file-pdf"></i>
+                    </div>
+                    <h3>Study Materials & PDF</h3>
+                    <p>Downloadable notes, cheat sheets, and important resources for every chapter and topic</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Mobile & Desktop Access</h3>
+                    <p>Learn on any device, anytime, anywhere. Seamless experience across all platforms</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2>Student Testimonials</h2>
+                <p>Success Stories from Our Students</p>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Bright Future Academy completely transformed my approach to learning. The teachers are incredibly supportive and the live classes made everything so clear. I improved my Math score from 72 to 95!"</p>
+                    <div class="student-info">
+                        <div class="student-avatar">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                        <div>
+                            <h4>Priya Sharma</h4>
+                            <p>Class 10, CBSE</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"The recorded lectures are a lifesaver! I can revise anytime. The test series helped me prepare for my board exams perfectly. Definitely recommend to all my friends."</p>
+                    <div class="student-info">
+                        <div class="student-avatar">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                        <div>
+                            <h4>Aarav Patel</h4>
+                            <p>Class 12, Science</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"The doubt clearing support is outstanding! No matter what question I had, the team was always ready to help. My Physics concepts became crystal clear. Thank you Bright Future Academy!"</p>
+                    <div class="student-info">
+                        <div class="student-avatar">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                        <div>
+                            <h4>Sneha Verma</h4>
+                            <p>Class 11, PCM</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <div class="section-header">
+                <h2>Affordable Pricing Plans</h2>
+                <p>Choose the Plan That Fits Your Needs</p>
+            </div>
+
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3>Basic Plan</h3>
+                    <div class="price">
+                        <span class="currency"></span>
+                        <span class="amount">199</span>
+                        <span class="period">/month</span>
+                    </div>
+                    <p class="plan-description">Perfect for getting started</p>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> Recorded Lectures Access</li>
+                        <li><i class="fas fa-check"></i> Study Materials PDF</li>
+                        <li><i class="fas fa-check"></i> Mobile App Access</li>
+                        <li><i class="fas fa-times"></i> Live Classes (Limited)</li>
+                        <li><i class="fas fa-times"></i> Doubt Sessions</li>
+                    </ul>
+                    <button class="btn btn-outline full-width" onclick="alert('Enroll via WhatsApp: 9876543210')">Choose Plan</button>
+                </div>
+
+                <div class="pricing-card featured">
+                    <span class="popular-badge">MOST POPULAR</span>
+                    <h3>Premium Plan</h3>
+                    <div class="price">
+                        <span class="currency"></span>
+                        <span class="amount">499</span>
+                        <span class="period">/month</span>
+                    </div>
+                    <p class="plan-description">Recommended for serious learners</p>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> All Basic Features</li>
+                        <li><i class="fas fa-check"></i> Unlimited Live Classes</li>
+                        <li><i class="fas fa-check"></i> Daily Doubt Sessions</li>
+                        <li><i class="fas fa-check"></i> Test Series Access</li>
+                        <li><i class="fas fa-check"></i> Personal Mentor</li>
+                    </ul>
+                    <button class="btn btn-primary full-width" onclick="alert('Enroll via WhatsApp: 9876543210')">Choose Plan</button>
+                </div>
+
+                <div class="pricing-card">
+                    <span class="save-badge">Save 20%</span>
+                    <h3>Yearly Plan</h3>
+                    <div class="price">
+                        <span class="currency"></span>
+                        <span class="amount">4,999</span>
+                        <span class="period">/year</span>
+                    </div>
+                    <p class="plan-description">Best value for committed students</p>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> All Premium Features</li>
+                        <li><i class="fas fa-check"></i> Lifetime Course Access</li>
+                        <li><i class="fas fa-check"></i> Extra Test Series</li>
+                        <li><i class="fas fa-check"></i> Priority Support</li>
+                        <li><i class="fas fa-check"></i> Free Study Materials Kit</li>
+                    </ul>
+                    <button class="btn btn-secondary full-width" onclick="alert('Enroll via WhatsApp: 9876543210')">Choose Plan</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Demo Class Form Section -->
+    <section id="demoForm" class="demo-section">
+        <div class="container">
+            <div class="demo-content">
+                <h2>Register for Free Demo Class</h2>
+                <p>Get a taste of our teaching methodology and course content absolutely free!</p>
+                
+                <form class="demo-form" id="demoFormElement">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Full Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Email Address" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="tel" placeholder="WhatsApp Number" required>
+                        </div>
+                        <div class="form-group">
+                            <select required>
+                                <option value="">Select Class</option>
+                                <option value="9">Class 9</option>
+                                <option value="10">Class 10</option>
+                                <option value="11">Class 11</option>
+                                <option value="12">Class 12</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group full-width">
+                            <select required>
+                                <option value="">Select Stream/Subject</option>
+                                <option value="science">Science</option>
+                                <option value="math">Mathematics</option>
+                                <option value="pcm">PCM (Physics, Chemistry, Math)</option>
+                                <option value="pcb">PCB (Physics, Chemistry, Biology)</option>
+                            </select>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-primary full-width">Register Now</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Get in Touch</h2>
+                <p>Any Questions? We are Here to Help!</p>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+91 98765 43210</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@brightfutureacademy.com</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h4>Address</h4>
+                            <p>123 Education Hub, Delhi 110001, India</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <div>
+                            <h4>WhatsApp</h4>
+                            <a href="https://wa.me/919876543210" target="_blank" class="whatsapp-link">Chat with Us</a>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="#" title="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" title="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="Phone Number">
+                        </div>
+                        <div class="form-group">
+                            <select required>
+                                <option value="">Select Subject</option>
+                                <option value="general">General Inquiry</option>
+                                <option value="enrollment">Course Enrollment</option>
+                                <option value="technical">Technical Issue</option>
+                                <option value="feedback">Feedback</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary full-width">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Bright Future Academy</h4>
+                    <p>Empowering students to achieve their academic dreams through quality online education.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#courses">Courses</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Courses</h4>
+                    <ul>
+                        <li><a href="#courses">Class 9-10 Science</a></li>
+                        <li><a href="#courses">Class 9-10 Math</a></li>
+                        <li><a href="#courses">Class 11-12 PCM</a></li>
+                        <li><a href="#courses">Class 11-12 PCB</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-icons">
+                        <a href="#" title="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Bright Future Academy. All rights reserved. | <a href="#" onclick="alert('Privacy Policy Coming Soon!')">Privacy Policy</a> | <a href="#" onclick="alert('Terms Coming Soon!')">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
